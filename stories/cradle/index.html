@@ -1,1 +1,105 @@
-Don't hack template ! Buy it then export
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stories / Cradle · Launchpad</title>
+  <meta name="description" content="Starter page for Stories / Cradle. Replace with production content." />
+  <style>
+    :root {
+      --bg: #060816;
+      --surface: rgba(255, 255, 255, 0.05);
+      --text: #f5f7ff;
+      --muted: rgba(245, 247, 255, 0.65);
+      --accent: #8e7cff;
+      --accent-strong: #a28bff;
+      --border: rgba(255, 255, 255, 0.08);
+      --radius: 20px;
+      font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.6;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      background: radial-gradient(circle at top, rgba(142, 124, 255, 0.25), transparent 60%), var(--bg);
+      color: var(--text);
+      display: flex;
+      justify-content: center;
+      padding: 48px 24px 72px;
+    }
+    .shell {
+      width: min(960px, 100%);
+      background: rgba(10, 11, 24, 0.8);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 48px clamp(24px, 5vw, 64px);
+      box-shadow: 0 25px 90px rgba(0, 0, 0, 0.45);
+      backdrop-filter: blur(18px);
+    }
+    header { margin-bottom: 42px; }
+    .eyebrow {
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: clamp(32px, 5vw, 56px);
+      line-height: 1.1;
+      margin-bottom: 16px;
+    }
+    .lede { font-size: 18px; color: var(--muted); max-width: 60ch; }
+    .panel {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      background: var(--surface);
+      margin-bottom: 24px;
+    }
+    .panel h2 { font-size: 20px; margin-bottom: 12px; }
+    .panel p { color: var(--muted); margin-bottom: 16px; }
+    .panel code { background: rgba(255, 255, 255, 0.08); padding: 2px 6px; border-radius: 4px; font-size: 14px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+    a.button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 20px;
+      border-radius: 999px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+    a.button.primary { background: var(--accent); color: #05060f; }
+    a.button.primary:hover { transform: translateY(-1px); background: var(--accent-strong); }
+    a.button.secondary { border: 1px solid var(--border); color: var(--text); }
+    footer { margin-top: 48px; text-align: center; color: var(--muted); font-size: 14px; }
+    footer a { color: var(--accent-strong); text-decoration: none; margin: 0 8px; }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <p class="eyebrow">stories/cradle</p>
+      <h1>Cradle</h1>
+      <p class="lede">You are viewing the stories / cradle page. Replace this placeholder with your own copy, media, and layout.</p>
+    </header>
+    <section class="panel">
+      <h2>Next steps</h2>
+      <p>Swap this placeholder layout with your production-ready markup, assets, and logic. You can wire up frameworks or embed components exported from your design tool.</p>
+      <div class="cta-row">
+        <a class="button primary" href="/">Back to home</a>
+        <a class="button secondary" href="https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web" target="_blank" rel="noreferrer">HTML + CSS resources</a>
+      </div>
+    </section>
+    <section class="panel">
+      <h2>Local content placeholder</h2>
+      <p>Drop your actual section markup into <code>stories/cradle</code>. You can keep this structure or replace it entirely.</p>
+    </section>
+    <footer>
+      Ready to ship? Deploy the <code>/workspace</code> directory to your static host.
+    </footer>
+  </div>
+</body>
+</html>
